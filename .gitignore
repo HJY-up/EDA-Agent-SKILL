@@ -1,0 +1,20 @@
+# 不纳入版本控制的内容
+
+# 真实工程备份（.eprj3 folder project 的备份副本）严禁入库
+# 备份只能放在用户指定的独立 <backup-dir>，不进入 runs/、Git 或赛事提交
+*.eprj3.backup/
+backup/
+*.backup/
+
+# 运行时产物（真实脱敏记录按需单独提交，默认忽略以避免误提交）
+runs/*
+!runs/README.md
+
+# Node / 系统
+node_modules/
+.DS_Store
+Thumbs.db
+
+# 本地编辑临时文件
+*.swp
+*.tmp
